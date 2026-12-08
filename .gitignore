@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+references/
+verification/
+.openai/
+*.tar.gz
