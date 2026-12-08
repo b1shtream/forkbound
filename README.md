@@ -1,6 +1,6 @@
 # Forkbound
 
-A small, playable DNA replication adventure with original vector enzyme characters. No packages, backend, accounts, or paid services are needed to play.
+A small, playable DNA replication adventure with original vector enzyme characters. The molecule view uses a bundled copy of Three.js for real 3D graphics and draggable rotation. No backend, accounts, or paid services are needed to play.
 
 ## Play
 
@@ -60,6 +60,8 @@ The gameplay engine is independent of the UI. Tests exercise complete missions, 
 - `engine.mjs`: game rules and mission definitions.
 - `game.js`: DOM interface, keyboard input, progress, accessibility, and audio.
 - `art.mjs`: original procedural SVG characters and DNA illustration.
+- `molecule.mjs`: live Three.js DNA model, 3D enzyme characters, and pointer rotation.
+- `assets/three*.js`: bundled Three.js 0.180.0, with its MIT license.
 - `style.css`: responsive layout and animation.
 - `server.mjs`: dependency-free local static server.
 
